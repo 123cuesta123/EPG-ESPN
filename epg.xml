@@ -533,7 +533,7 @@
   </programme>
   <programme start="20261206060000 -0500" stop="20261206070000 -0500" channel="espn2-lat.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261206070000 -0500" stop="20261206085000 -0500" channel="espn2-lat.tv">
@@ -583,37 +583,37 @@
   </programme>
   <programme start="20261206230000 -0500" stop="20261207000000 -0500" channel="espn2-lat.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207000000 -0500" stop="20261207010000 -0500" channel="espn2-lat.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207010000 -0500" stop="20261207020000 -0500" channel="espn2-lat.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207020000 -0500" stop="20261207030000 -0500" channel="espn2-lat.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207030000 -0500" stop="20261207040000 -0500" channel="espn2-lat.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207040000 -0500" stop="20261207050000 -0500" channel="espn2-lat.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207050000 -0500" stop="20261207060000 -0500" channel="espn2-lat.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207060000 -0500" stop="20261207070000 -0500" channel="espn2-lat.tv">
@@ -2291,66 +2291,6 @@
     <desc lang="es">El show donde las personalidades fuertes y el carácter único serán los protagonistas de las noticias deportivas.</desc>
     <category lang="es">Generación fútbol</category>
   </programme>
-  <programme start="20261205060000 -0500" stop="20261205080000 -0500" channel="espn3-mx.tv">
-    <title lang="es">SportsCenter</title>
-    <desc lang="es">Ofrece informaciones, análisis y comentarios profundos del deporte internacional, pero con especial énfasis sobre todo lo referente a las disciplinas sudamericanas.</desc>
-    <category lang="es">SportsCenter</category>
-  </programme>
-  <programme start="20261205080000 -0500" stop="20261205092000 -0500" channel="espn3-mx.tv">
-    <title lang="es">Georgia World Congress Center, Atlanta, GA, USA</title>
-    <desc lang="es">La previa y cobertura de la red de fútbol americano universitario, transmitida directamente desde el campus, con todas las noticias y análisis de los partidos.</desc>
-    <category lang="es">College GameDay</category>
-  </programme>
-  <programme start="20261205092000 -0500" stop="20261205113000 -0500" channel="espn3-mx.tv">
-    <title lang="es">Willem II vs. Feyenoord</title>
-    <desc lang="es">Vive las emociones de los partidos de la 71º edición de la Eredivisie, la máxima competición profesional de fútbol en Países Bajos que reúne a los equipos más destacados del país en encuentros cargados de adrenalina y competencia.</desc>
-    <category lang="es">Fecha 15, Koning Willem II Stadion</category>
-  </programme>
-  <programme start="20261205113000 -0500" stop="20261205120000 -0500" channel="espn3-mx.tv">
-    <title lang="es">Acción de la NBA</title>
-    <desc lang="es">Todos los protagonistas, los mejores momentos de la liga de básquet mas importante del mundo, la NBA.</desc>
-    <category lang="es">Acción de la NBA</category>
-  </programme>
-  <programme start="20261205120000 -0500" stop="20261205125000 -0500" channel="espn3-mx.tv">
-    <title lang="es">ESPN Knockout, el show</title>
-    <desc lang="es">El show de box más importante del mundo, porque cuenta con una cobertura global del deporte de contacto más emblemático y porque ofrece la mayor variedad de voces y opiniones de habla hispana.</desc>
-    <category lang="es">ESPN Knockout, el show</category>
-  </programme>
-  <programme start="20261205125000 -0500" stop="20261205150000 -0500" channel="espn3-mx.tv">
-    <title lang="es">AZ vs. PSV</title>
-    <desc lang="es">Vive las emociones de los partidos de la 71º edición de la Eredivisie, la máxima competición profesional de fútbol en Países Bajos que reúne a los equipos más destacados del país en encuentros cargados de adrenalina y competencia.</desc>
-    <category lang="es">Fecha 15, AFAS Stadion(Alkmaar)</category>
-  </programme>
-  <programme start="20261205150000 -0500" stop="20261205170000 -0500" channel="espn3-mx.tv">
-    <title lang="es">Inglaterra vs. Ucrania</title>
-    <desc lang="es">Lo más emocionante de los partidos clasificatorios para la Copa Mundial Femenina de la FIFA 2027. Los amantes del deporte podrán disfrutar de un proceso que determina los 31 equipos que acompañarán a Brasil, país anfitrión.</desc>
-    <category lang="es">Eliminatorias - Copa Mundial de la FIFA Femenina 2027</category>
-  </programme>
-  <programme start="20261205170000 -0500" stop="20261205210000 -0500" channel="espn3-mx.tv">
-    <title lang="es">NCAA Women's Volleyball</title>
-    <desc lang="es" />
-    <category lang="es">NCAA Women's Volleyball</category>
-  </programme>
-  <programme start="20261205210000 -0500" stop="20261205230000 -0500" channel="espn3-mx.tv">
-    <title lang="es">Suecia vs. Escocia</title>
-    <desc lang="es">Lo más emocionante de los partidos clasificatorios para la Copa Mundial Femenina de la FIFA 2027. Los amantes del deporte podrán disfrutar de un proceso que determina los 31 equipos que acompañarán a Brasil, país anfitrión.</desc>
-    <category lang="es">Eliminatorias - Copa Mundial de la FIFA Femenina 2027</category>
-  </programme>
-  <programme start="20261205230000 -0500" stop="20261206010000 -0500" channel="espn3-mx.tv">
-    <title lang="es">Inglaterra vs. Ucrania</title>
-    <desc lang="es">Lo más emocionante de los partidos clasificatorios para la Copa Mundial Femenina de la FIFA 2027. Los amantes del deporte podrán disfrutar de un proceso que determina los 31 equipos que acompañarán a Brasil, país anfitrión.</desc>
-    <category lang="es">Eliminatorias - Copa Mundial de la FIFA Femenina 2027</category>
-  </programme>
-  <programme start="20261206010000 -0500" stop="20261206030000 -0500" channel="espn3-mx.tv">
-    <title lang="es">Jamaica vs. Canadá</title>
-    <desc lang="es">Vive la emoción de los partidos clasificatorios del Campeonato Femenino de la Concacaf de 2026. El torneo sirve como clasificatorio para la Copa Mundial Femenina de Fútbol de 2027 y para el Torneo Olímpico de fútbol femenino 2028.</desc>
-    <category lang="es">Final, Shell Energy Stadium, Houston, TX, USA</category>
-  </programme>
-  <programme start="20261206030000 -0500" stop="20261206055000 -0500" channel="espn3-mx.tv">
-    <title lang="es">Calvin vs. WashU</title>
-    <desc lang="es" />
-    <category lang="es">Championship, UPMC Cooper Fieldhouse, Pittsburgh, PA, USA</category>
-  </programme>
   <programme start="20261206055000 -0500" stop="20261206080000 -0500" channel="espn3-mx.tv">
     <title lang="es">Burnley vs. Preston North End</title>
     <desc lang="es">Vive los partidos de la 25º edición de la segunda división de Inglaterra, la English Football League Championship con un total de 24 equipos que competirán por el trofeo y el ascenso a la Primera división.</desc>
@@ -3518,17 +3458,17 @@
   </programme>
   <programme start="20261206060000 -0500" stop="20261206070000 -0500" channel="espn2-arg.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261206070000 -0500" stop="20261206080000 -0500" channel="espn2-arg.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261206080000 -0500" stop="20261206090000 -0500" channel="espn2-arg.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261206090000 -0500" stop="20261206105000 -0500" channel="espn2-arg.tv">
@@ -3553,7 +3493,7 @@
   </programme>
   <programme start="20261206152500 -0500" stop="20261206170000 -0500" channel="espn2-arg.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261206170000 -0500" stop="20261206184500 -0500" channel="espn2-arg.tv">
@@ -3568,7 +3508,7 @@
   </programme>
   <programme start="20261206205500 -0500" stop="20261206214500 -0500" channel="espn2-arg.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261206214500 -0500" stop="20261206235500 -0500" channel="espn2-arg.tv">
@@ -3583,27 +3523,27 @@
   </programme>
   <programme start="20261207010000 -0500" stop="20261207020000 -0500" channel="espn2-arg.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207020000 -0500" stop="20261207030000 -0500" channel="espn2-arg.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207030000 -0500" stop="20261207040000 -0500" channel="espn2-arg.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207040000 -0500" stop="20261207050000 -0500" channel="espn2-arg.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207050000 -0500" stop="20261207060000 -0500" channel="espn2-arg.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Los hechos principales, las imágenes que marcaron el día, temas fundamentales y controvertidos. Información veraz y opinión transparente del mundo del deporte, sin renunciar al buen humor.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207060000 -0500" stop="20261207070000 -0500" channel="espn2-arg.tv">
@@ -6058,17 +5998,17 @@
   </programme>
   <programme start="20261206060000 -0500" stop="20261206070000 -0500" channel="espn2-chi.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Repaso de la actualidad deportiva del país, además del presente de los diferentes clubes, analizando la coyuntura actual de la Selección Chilena y el estado de los jugadores de fútbol chilenos en el ámbito internacional.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261206070000 -0500" stop="20261206080000 -0500" channel="espn2-chi.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Repaso de la actualidad deportiva del país, además del presente de los diferentes clubes, analizando la coyuntura actual de la Selección Chilena y el estado de los jugadores de fútbol chilenos en el ámbito internacional.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261206080000 -0500" stop="20261206090000 -0500" channel="espn2-chi.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Repaso de la actualidad deportiva del país, además del presente de los diferentes clubes, analizando la coyuntura actual de la Selección Chilena y el estado de los jugadores de fútbol chilenos en el ámbito internacional.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261206090000 -0500" stop="20261206105000 -0500" channel="espn2-chi.tv">
@@ -6118,27 +6058,27 @@
   </programme>
   <programme start="20261207010000 -0500" stop="20261207020000 -0500" channel="espn2-chi.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Repaso de la actualidad deportiva del país, además del presente de los diferentes clubes, analizando la coyuntura actual de la Selección Chilena y el estado de los jugadores de fútbol chilenos en el ámbito internacional.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207020000 -0500" stop="20261207030000 -0500" channel="espn2-chi.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Repaso de la actualidad deportiva del país, además del presente de los diferentes clubes, analizando la coyuntura actual de la Selección Chilena y el estado de los jugadores de fútbol chilenos en el ámbito internacional.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207030000 -0500" stop="20261207040000 -0500" channel="espn2-chi.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Repaso de la actualidad deportiva del país, además del presente de los diferentes clubes, analizando la coyuntura actual de la Selección Chilena y el estado de los jugadores de fútbol chilenos en el ámbito internacional.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207040000 -0500" stop="20261207050000 -0500" channel="espn2-chi.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Repaso de la actualidad deportiva del país, además del presente de los diferentes clubes, analizando la coyuntura actual de la Selección Chilena y el estado de los jugadores de fútbol chilenos en el ámbito internacional.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207050000 -0500" stop="20261207060000 -0500" channel="espn2-chi.tv">
     <title lang="es">SportsCenter</title>
-    <desc lang="es">SportsCenter es todo el deporte nacional e internacional. Todos los días, todo el día, en las pantallas de ESPN.</desc>
+    <desc lang="es">Repaso de la actualidad deportiva del país, además del presente de los diferentes clubes, analizando la coyuntura actual de la Selección Chilena y el estado de los jugadores de fútbol chilenos en el ámbito internacional.</desc>
     <category lang="es">SportsCenter</category>
   </programme>
   <programme start="20261207060000 -0500" stop="20261207070000 -0500" channel="espn2-chi.tv">
